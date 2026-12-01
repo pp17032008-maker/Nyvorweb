@@ -13,7 +13,7 @@ export const Hero: React.FC = () => {
   };
 
   return (
-    <section className="w-full bg-[#0F0F11] text-[#F5F5F5] px-4 sm:px-8 py-6">
+    <section className="w-full bg-black/25 backdrop-blur-md text-[#F5F5F5] px-4 sm:px-8 py-6">
       <div className="max-w-5xl mx-auto">
         <div className="mb-5">
           <h1 className="text-3xl sm:text-5xl font-bold tracking-tight uppercase text-white">
@@ -34,7 +34,7 @@ export const Hero: React.FC = () => {
             className="w-full aspect-[1080/1350] object-cover object-center block"
           />
 
-          <div className="absolute top-3 right-3 px-2.5 py-1 bg-[#0F0F11]/85 backdrop-blur-sm border border-[#2A2A32]">
+          <div className="absolute top-3 right-3 px-2.5 py-1 bg-black/25 backdrop-blur-md/85 backdrop-blur-sm border border-[#2A2A32]">
             <span className="font-mono text-[9px] tracking-[0.2em] text-[#D4AF37] uppercase">
               CAMPAIGN · 01
             </span>
@@ -44,7 +44,7 @@ export const Hero: React.FC = () => {
             <button
               type="button"
               onClick={scrollToShop}
-              className="pointer-events-auto w-full sm:w-[48%] flex items-center justify-between px-3 py-2 bg-[#0F0F11]/90 hover:bg-[#D4AF37] text-[#F5F5F5] hover:text-[#0F0F11] border border-[#D4AF37]/75 backdrop-blur-sm transition-all duration-200 cursor-pointer"
+              className="pointer-events-auto w-full sm:w-[48%] flex items-center justify-between px-3 py-2 bg-black/25 backdrop-blur-md/90 hover:bg-[#D4AF37] text-[#F5F5F5] hover:text-[#0F0F11] border border-[#D4AF37]/75 backdrop-blur-sm transition-all duration-200 cursor-pointer"
             >
               <span className="text-[10px] font-semibold tracking-[0.14em] uppercase truncate">
                 SHOP THE COLLECTION
@@ -56,7 +56,7 @@ export const Hero: React.FC = () => {
               <button
                 type="button"
                 onClick={openDarkCatalogue}
-                className="w-full flex items-center justify-between px-3 py-2 bg-[#0F0F11]/90 hover:bg-[#D4AF37] text-[#F5F5F5] hover:text-[#0F0F11] border border-[#D4AF37]/75 backdrop-blur-sm transition-all duration-200 cursor-pointer"
+                className="w-full flex items-center justify-between px-3 py-2 bg-black/25 backdrop-blur-md/90 hover:bg-[#D4AF37] text-[#F5F5F5] hover:text-[#0F0F11] border border-[#D4AF37]/75 backdrop-blur-sm transition-all duration-200 cursor-pointer"
               >
                 <span className="text-[10px] font-semibold tracking-[0.14em] uppercase truncate">
                   DARK CATALOGUE
