@@ -73,7 +73,7 @@ export function ProductGrid({ onAddToBag }: Props) {
   }, []);
 
   
-  const COMING_SOON_CATS = ["t-shirts", "shirts", "jackets"];
+  const COMING_SOON_CATS = ["t-shirts", "shirts", "jackets", "denim"];
   const normalizeCatLabel = (raw: string | null) => {
     if (!raw) return null;
     const cleaned = decodeURIComponent(raw).toLowerCase().trim();
@@ -85,6 +85,7 @@ export function ProductGrid({ onAddToBag }: Props) {
     if (cleaned === "t-shirts" || cleaned === "tshirts" || cleaned === "t-shirt") return "T-Shirts";
     if (cleaned === "shirts" || cleaned === "shirt") return "Shirts";
     if (cleaned === "jackets" || cleaned === "jacket") return "Jackets";
+    if (cleaned === "denim") return "Denim";
     return raw;
   };
   const applyCategoryFromUrl = () => {

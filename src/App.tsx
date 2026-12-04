@@ -10,6 +10,23 @@ import { CartDrawer, type CartItem } from '@/components/CartDrawer';
 import { SearchOverlay } from '@/components/SearchOverlay';
 import { ProductDetail } from '@/components/ProductDetail';
 import { ContactPage } from '@/components/ContactPage';
+import {
+  NyvorAboutPage,
+  NyvorBrandStoryPage,
+  SustainabilityPage,
+  AtelierPage,
+  CareersPage,
+  PressPage,
+  StockistsPage,
+  SupportTicketPage,
+  SizeGuidePage,
+  TrackOrderPage,
+  FaqsPage,
+  NyvorContactPage,
+  PrivacyPolicyPage,
+  TermsOfServicePage,
+  CookiesPolicyPage,
+} from "@/components/InfoPages";
 import { AboutPage } from '@/components/AboutPage';
 import { CheckoutPage } from '@/components/CheckoutPage';
 import type { Product } from '@/data/products';
@@ -178,19 +195,63 @@ function AppContent() {
             element={<ProductGrid onAddToBag={handleQuickAdd} />}
           />
           <Route
-            path="/brand-story"
-            element={<BrandStoryAccordion />}
+            path="/brand-story" element={<NyvorBrandStoryPage />}
           />
           <Route
-            path="/contact"
-            element={<ContactPage />}
+            path="/contact" element={<NyvorContactPage />}
           />
           <Route
-            path="/about"
-            element={<AboutPage />}
+            path="/about" element={<NyvorAboutPage />}
+          />
+          
+          <Route path="/sustainability" element={<SustainabilityPage />} />
+          <Route path="/atelier" element={<AtelierPage />} />
+          <Route path="/careers" element={<CareersPage />} />
+          <Route path="/press" element={<PressPage />} />
+          <Route path="/stockists" element={<StockistsPage />} />
+          <Route
+            path="/support"
+            element={
+              <SupportTicketPage
+                eyebrow="CUSTOMER CARE // SUPPORT"
+                title="Customer Support Desk"
+                subtitle="Submit your issue below and it will be routed directly to nyvorcircle@gmail.com for immediate action."
+                categoryLabel="Support"
+              />
+            }
           />
           <Route
-            path="/checkout"
+            path="/shipping-info"
+            element={
+              <SupportTicketPage
+                eyebrow="LOGISTICS // SHIPPING INFO"
+                title="Shipping Information & Delivery Help"
+                subtitle="Pan-India dispatch from Dehradun within 24–48 hours (3–6 business days delivery). Need address or delivery help? Submit below."
+                categoryLabel="Shipping Info"
+                policyNote="Standard Pan-India Dispatch: 24–48 hrs from Dehradun · Delivery in 3–6 business days · Pre-paid & COD available."
+              />
+            }
+          />
+          <Route
+            path="/returns-exchanges"
+            element={
+              <SupportTicketPage
+                eyebrow="AFTERCARE // RETURNS & EXCHANGES"
+                title="Returns & Size Exchanges"
+                subtitle="Request a size exchange or return within 7 days of delivery. Fill out your details below for direct action via nyvorcircle@gmail.com."
+                categoryLabel="Returns & Exchanges"
+                policyNote="7-Day Easy Size Exchange & Return Window · Items must be unworn, unwashed, with original NYVOR tags intact."
+              />
+            }
+          />
+          <Route path="/size-guide" element={<SizeGuidePage />} />
+          <Route path="/track-order" element={<TrackOrderPage />} />
+          <Route path="/faqs" element={<FaqsPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="/terms-of-service" element={<TermsOfServicePage />} />
+          <Route path="/cookies" element={<CookiesPolicyPage />} />
+
+          <Route path="/checkout"
             element={
               <CheckoutPage
                 cartItems={cartItems}

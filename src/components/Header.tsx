@@ -12,8 +12,8 @@ const categories = ['T-Shirts', 'Shirts', 'Hoodies', 'Sweatshirts', 'Jackets', '
 const navLinks = [
   { label: 'Shop', to: '#shop', isHash: true },
   { label: 'Drops', to: '/drops', isHash: false },
-  { label: 'About', to: '#discover', isHash: true },
-  { label: 'Support', to: '#contact-info', isHash: true },
+  { label: 'About', to: '/about', isHash: false },
+  { label: 'Support', to: '/support', isHash: false },
 ];
 
 export function Header({ cartCount, onCartClick, onSearchClick }: Props) {
