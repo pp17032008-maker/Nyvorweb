@@ -76,6 +76,7 @@ export function ProductGrid({ onAddToBag }: Props) {
 
   let filtered = products.filter((p) => {
     if (activeCategory === 'All Drops') return true;
+        if (activeCategory === 'Dark Catalogue') return Boolean(p.is_dark_catalogue);
     if (!p.category) return false;
 
     const prodCat = p.category.toLowerCase().replace(/s$/, '').trim();
