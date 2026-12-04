@@ -22,6 +22,18 @@ export function Header({ cartCount, onCartClick, onSearchClick }: Props) {
   const [megaOpen, setMegaOpen] = useState(false);
   const megaRef = useRef<HTMLDivElement>(null);
   const navigate = useNavigate();
+  const selectCatalogueAndScroll = (cat: string) => {
+    setMegaOpen(false);
+    setMobileOpen(false);
+    window.dispatchEvent(new CustomEvent("nyvor:select-catalogue", { detail: cat }));
+    const el = document.getElementById("shop") || document.getElementById("collection") || document.querySelector("[data-catalogue-grid]");
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    } else {
+      navigate("/shop?category=" + encodeURIComponent(cat.toLowerCase()));
+    }
+  };
+
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -109,7 +121,7 @@ export function Header({ cartCount, onCartClick, onSearchClick }: Props) {
                       key={cat}
                       onClick={() => {
                         setMegaOpen(false);
-                        navigate(`/shop?category=${cat.toLowerCase()}`);
+                        if (["Hoodies", "Sweatshirts", "Lowers", "Dark Catalogue"].includes(cat)) { selectCatalogueAndScroll(cat); } else { navigate(`/shop?category=${cat.toLowerCase()}`); }
                       }}
                       className="flex items-center justify-between w-full px-4 py-3 text-xs font-medium tracking-[0.14em] uppercase text-[#D4D4DC] hover:text-[#D4AF37] hover:bg-[#1E1E25] transition-colors group"
                     >

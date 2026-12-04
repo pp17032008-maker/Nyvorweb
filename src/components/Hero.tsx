@@ -43,7 +43,7 @@ export const Hero: React.FC = () => {
           <div className="absolute bottom-2.5 left-2.5 right-2.5 sm:bottom-4 sm:left-4 sm:right-4 flex flex-col sm:flex-row items-stretch sm:items-end justify-between gap-2 pointer-events-none">
             <button
               type="button"
-              onClick={scrollToShop}
+              onClick={() => { window.dispatchEvent(new CustomEvent("nyvor:select-catalogue", { detail: "All Drops" })); scrollToShop(); }}
               className="pointer-events-auto w-full sm:w-[48%] flex items-center justify-between px-3 py-2 bg-black/25 backdrop-blur-md/90 hover:bg-[#D4AF37] text-[#F5F5F5] hover:text-[#0F0F11] border border-[#D4AF37]/75 backdrop-blur-sm transition-all duration-200 cursor-pointer"
             >
               <span className="text-[10px] font-semibold tracking-[0.14em] uppercase truncate">
