@@ -72,7 +72,7 @@ export function ProductGrid({ onAddToBag }: Props) {
     return () => window.removeEventListener("nyvor:select-catalogue", handler);
   }, []);
 
-  const categories = ['All Drops', 'Hoodies', 'Sweatshirts', 'Dark Catalogue'];
+  const categories = ['All Drops', 'Hoodies', 'Sweatshirts', 'Lowers', 'Dark Catalogue'];
 
   let filtered = products.filter((p) => {
     if (activeCategory === 'All Drops') return true;
