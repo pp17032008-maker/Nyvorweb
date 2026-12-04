@@ -72,6 +72,41 @@ export function ProductGrid({ onAddToBag }: Props) {
     return () => window.removeEventListener("nyvor:select-catalogue", handler);
   }, []);
 
+  
+  const COMING_SOON_CATS = ["t-shirts", "shirts", "jackets"];
+  const normalizeCatLabel = (raw: string | null) => {
+    if (!raw) return null;
+    const cleaned = decodeURIComponent(raw).toLowerCase().trim();
+    if (cleaned === "all drops" || cleaned === "all" || cleaned === "shop") return "All Drops";
+    if (cleaned === "hoodies") return "Hoodies";
+    if (cleaned === "sweatshirts") return "Sweatshirts";
+    if (cleaned === "lowers") return "Lowers";
+    if (cleaned === "dark catalogue" || cleaned === "dark") return "Dark Catalogue";
+    if (cleaned === "t-shirts" || cleaned === "tshirts" || cleaned === "t-shirt") return "T-Shirts";
+    if (cleaned === "shirts" || cleaned === "shirt") return "Shirts";
+    if (cleaned === "jackets" || cleaned === "jacket") return "Jackets";
+    return raw;
+  };
+  const applyCategoryFromUrl = () => {
+    const params = new URLSearchParams(window.location.search);
+    const fromQuery = normalizeCatLabel(params.get("category"));
+    if (fromQuery) {
+      setActiveCategory(fromQuery);
+      return true;
+    }
+    const hash = window.location.hash || "";
+    const qIdx = hash.indexOf("category=");
+    if (qIdx !== -1) {
+      const val = hash.slice(qIdx + 9).split("&")[0];
+      const fromHash = normalizeCatLabel(val);
+      if (fromHash) {
+        setActiveCategory(fromHash);
+        return true;
+      }
+    }
+    return false;
+  };
+
   const categories = ['All Drops', 'Hoodies', 'Sweatshirts', 'Lowers', 'Dark Catalogue'];
 
   let filtered = products.filter((p) => {
@@ -84,6 +119,18 @@ export function ProductGrid({ onAddToBag }: Props) {
 
     return prodCat.includes(targetCat) || targetCat.includes(prodCat);
   });
+
+  
+  const isComingSoonCategory = COMING_SOON_CATS.includes(activeCategory.toLowerCase().trim());
+  if (isComingSoonCategory) {
+    return (
+      <div className="py-16 px-4 text-center border border-[#2A2A32] bg-[#141417] my-6">
+        <p className="font-mono text-xs tracking-[0.2em] uppercase text-[#D4AF37] mb-2">COMING SOON</p>
+        <h3 className="text-xl font-semibold text-white uppercase tracking-wide mb-2">{activeCategory}</h3>
+        <p className="text-sm text-[#A4A4AE] max-w-md mx-auto">This collection is currently in production and will launch soon.</p>
+      </div>
+    );
+  }
 
   if (sortBy === 'Price: Low to High') {
     filtered = [...filtered].sort((a, b) => (a.selling_price || 0) - (b.selling_price || 0));

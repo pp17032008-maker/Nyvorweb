@@ -121,7 +121,7 @@ export function Header({ cartCount, onCartClick, onSearchClick }: Props) {
                       key={cat}
                       onClick={() => {
                         setMegaOpen(false);
-                        if (["Hoodies", "Sweatshirts", "Lowers", "Dark Catalogue"].includes(cat)) { selectCatalogueAndScroll(cat); } else { navigate(`/shop?category=${cat.toLowerCase()}`); }
+                        if (["Hoodies", "Sweatshirts", "Lowers", "Dark Catalogue"].includes(cat)) { selectCatalogueAndScroll(cat); } else { selectCatalogueAndScroll(cat); }
                       }}
                       className="flex items-center justify-between w-full px-4 py-3 text-xs font-medium tracking-[0.14em] uppercase text-[#D4D4DC] hover:text-[#D4AF37] hover:bg-[#1E1E25] transition-colors group"
                     >
@@ -224,7 +224,7 @@ export function Header({ cartCount, onCartClick, onSearchClick }: Props) {
                   key={cat}
                   onClick={() => {
                     setMobileOpen(false);
-                    navigate(`/shop?category=${cat.toLowerCase()}`);
+                    selectCatalogueAndScroll(cat);
                   }}
                   className="flex items-center justify-between w-full py-3 text-xs font-medium tracking-[0.14em] uppercase text-[#B4B4BE] hover:text-[#D4AF37] transition-colors"
                 >
