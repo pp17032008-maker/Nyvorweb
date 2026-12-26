@@ -1,0 +1,1696 @@
+{
+ "a43e8713-9fe6-4ec3-ae81-892373a11cc2": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.48) hue-rotate(-26deg) saturate(2.05) brightness(0.95)",
+  "flipSide": false,
+  "frontAspect": 0.817,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "coral",
+  "colors": [
+   {
+    "id": "coral",
+    "name": "Coral",
+    "swatch": "#d97b6c",
+    "filter": "none",
+    "sideFilter": "sepia(0.48) hue-rotate(-26deg) saturate(2.05) brightness(0.95)"
+   }
+  ],
+  "subtitle": "Coral \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "2c681011-41a1-4c5a-8025-aa1bb354efdd": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.48) hue-rotate(-26deg) saturate(2.05) brightness(0.95)",
+  "flipSide": true,
+  "frontAspect": 0.752,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "coral",
+  "colors": [
+   {
+    "id": "coral",
+    "name": "Coral",
+    "swatch": "#d97b6c",
+    "filter": "none",
+    "sideFilter": "sepia(0.48) hue-rotate(-26deg) saturate(2.05) brightness(0.95)"
+   }
+  ],
+  "subtitle": "Coral \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "75a58119-a893-459e-8476-d4a25b0f016f": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.55) hue-rotate(174deg) saturate(2.0) brightness(0.94)",
+  "flipSide": false,
+  "frontAspect": 0.748,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "sky-blue",
+  "colors": [
+   {
+    "id": "sky-blue",
+    "name": "Sky Blue",
+    "swatch": "#89b2d3",
+    "filter": "none",
+    "sideFilter": "sepia(0.55) hue-rotate(174deg) saturate(2.0) brightness(0.94)"
+   }
+  ],
+  "subtitle": "Sky Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "2ac96041-c02c-497a-8198-7a7bca1d4a01": {
+  "sideImage": "/cutouts/side/side_hoodie_forest.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.707,
+  "sideAspect": 0.259,
+  "category": "Hoodies",
+  "defaultColorId": "bottle-green",
+  "colors": [
+   {
+    "id": "bottle-green",
+    "name": "Bottle Green",
+    "swatch": "#173d2c",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Bottle Green \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "3aa652ee-0132-4cef-8a4e-bbaf6a806958": {
+  "sideImage": "/cutouts/side/side_hoodie_forest.png",
+  "sideFilter": "sepia(0.45) hue-rotate(-58deg) saturate(0.85) brightness(0.96)",
+  "flipSide": true,
+  "frontAspect": 0.709,
+  "sideAspect": 0.259,
+  "category": "Hoodies",
+  "defaultColorId": "olive-green",
+  "colors": [
+   {
+    "id": "olive-green",
+    "name": "Olive Green",
+    "swatch": "#55603e",
+    "filter": "none",
+    "sideFilter": "sepia(0.45) hue-rotate(-58deg) saturate(0.85) brightness(0.96)"
+   }
+  ],
+  "subtitle": "Olive Green \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "6e965d62-59a6-44d7-a88b-7bb23ac94ce7": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.741,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "navy-blue",
+  "colors": [
+   {
+    "id": "navy-blue",
+    "name": "Navy Blue",
+    "swatch": "#1e2e4a",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Navy Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "9075e469-dc07-4902-b755-ce214b2fd711": {
+  "sideImage": "/cutouts/side/side_hoodie_forest.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.731,
+  "sideAspect": 0.259,
+  "category": "Hoodies",
+  "defaultColorId": "bottle-green",
+  "colors": [
+   {
+    "id": "bottle-green",
+    "name": "Bottle Green",
+    "swatch": "#173d2c",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Bottle Green \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "d805e24c-42ee-4010-b110-1e0795ac36ff": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "brightness(0.55) contrast(1.22)",
+  "flipSide": false,
+  "frontAspect": 0.779,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.55) contrast(1.22)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "6bf6ca24-0770-4ea8-b9b7-88ca41429cba": {
+  "sideImage": "/cutouts/side/side_lower_charcoal.png",
+  "sideFilter": "brightness(0.84) contrast(1.14)",
+  "flipSide": false,
+  "frontAspect": 0.428,
+  "sideAspect": 0.281,
+  "category": "Lowers",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.84) contrast(1.14)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "50c7da22-dbef-4fcf-b9f5-c7fd57397d5f": {
+  "sideImage": "/cutouts/side/side_lower_charcoal.png",
+  "sideFilter": "brightness(0.84) contrast(1.14)",
+  "flipSide": false,
+  "frontAspect": 0.447,
+  "sideAspect": 0.281,
+  "category": "Lowers",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.84) contrast(1.14)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "33d61036-fd8c-4bbc-bc56-aefdd21918a4": {
+  "sideImage": "/cutouts/side/side_lower_sand.png",
+  "sideFilter": "sepia(0.24) saturate(1.05) brightness(1.22) contrast(0.94)",
+  "flipSide": true,
+  "frontAspect": 0.424,
+  "sideAspect": 0.276,
+  "category": "Lowers",
+  "defaultColorId": "off-white",
+  "colors": [
+   {
+    "id": "off-white",
+    "name": "Off White",
+    "swatch": "#ebe6da",
+    "filter": "none",
+    "sideFilter": "sepia(0.24) saturate(1.05) brightness(1.22) contrast(0.94)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "79a4ac9a-1e0f-4825-b559-be9b90f102e4": {
+  "sideImage": "/cutouts/side/side_lower_sand.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.462,
+  "sideAspect": 0.276,
+  "category": "Lowers",
+  "defaultColorId": "grey-melange",
+  "colors": [
+   {
+    "id": "grey-melange",
+    "name": "Grey Melange",
+    "swatch": "#8e8f92",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Grey Melange \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "18852ae9-002b-4b4e-bd7d-418e3ed56588": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.38) hue-rotate(228deg) saturate(1.35) brightness(0.98)",
+  "flipSide": true,
+  "frontAspect": 0.886,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "lavender",
+  "colors": [
+   {
+    "id": "lavender",
+    "name": "Lavender",
+    "swatch": "#b7a6cf",
+    "filter": "none",
+    "sideFilter": "sepia(0.38) hue-rotate(228deg) saturate(1.35) brightness(0.98)"
+   }
+  ],
+  "subtitle": "Lavender \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "5864f88b-baab-4542-983d-c269d3591594": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "sepia(0.85) hue-rotate(-38deg) saturate(2.6) brightness(1.08)",
+  "flipSide": false,
+  "frontAspect": 0.869,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "maroon",
+  "colors": [
+   {
+    "id": "maroon",
+    "name": "Maroon",
+    "swatch": "#5a1e28",
+    "filter": "none",
+    "sideFilter": "sepia(0.85) hue-rotate(-38deg) saturate(2.6) brightness(1.08)"
+   }
+  ],
+  "subtitle": "Maroon \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "5562fcef-8fff-420b-b813-5c4f1c6e2fce": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "sepia(0.45) hue-rotate(188deg) saturate(2.0) brightness(0.78)",
+  "flipSide": false,
+  "frontAspect": 0.933,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "navy-blue",
+  "colors": [
+   {
+    "id": "navy-blue",
+    "name": "Navy Blue",
+    "swatch": "#1e2e4a",
+    "filter": "none",
+    "sideFilter": "sepia(0.45) hue-rotate(188deg) saturate(2.0) brightness(0.78)"
+   }
+  ],
+  "subtitle": "Navy Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "e10add31-0eda-454e-b797-14836c2913d3": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "grayscale(1) brightness(0.96) contrast(0.98)",
+  "flipSide": true,
+  "frontAspect": 0.843,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "grey-melange",
+  "colors": [
+   {
+    "id": "grey-melange",
+    "name": "Grey Melange",
+    "swatch": "#a8aaad",
+    "filter": "none",
+    "sideFilter": "grayscale(1) brightness(0.96) contrast(0.98)"
+   }
+  ],
+  "subtitle": "White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "ce4a1534-f8b1-4c9a-91a0-09371e3993bf": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)",
+  "flipSide": false,
+  "frontAspect": 0.891,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "olive-green",
+  "colors": [
+   {
+    "id": "olive-green",
+    "name": "Olive Green",
+    "swatch": "#55603e",
+    "filter": "none",
+    "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)"
+   }
+  ],
+  "subtitle": "Olive Green \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "5c9b2e2a-313a-47ab-a85e-0163b0eddda2": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "brightness(1.08) contrast(0.96)",
+  "flipSide": false,
+  "frontAspect": 0.726,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "white",
+  "colors": [
+   {
+    "id": "white",
+    "name": "White",
+    "swatch": "#f4f4f1",
+    "filter": "none",
+    "sideFilter": "brightness(1.08) contrast(0.96)"
+   }
+  ],
+  "subtitle": "White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "1c3da94c-e792-4eb3-86a2-58079ad84c9e": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "sepia(0.82) hue-rotate(-36deg) saturate(2.4) brightness(0.74)",
+  "flipSide": true,
+  "frontAspect": 0.899,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "maroon",
+  "colors": [
+   {
+    "id": "maroon",
+    "name": "Maroon",
+    "swatch": "#5a1e28",
+    "filter": "none",
+    "sideFilter": "sepia(0.82) hue-rotate(-36deg) saturate(2.4) brightness(0.74)"
+   }
+  ],
+  "subtitle": "Maroon \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "ed1d4058-fde7-4126-839b-12e0a35e35da": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.36) hue-rotate(-42deg) saturate(1.65) brightness(1.05)",
+  "flipSide": false,
+  "frontAspect": 0.806,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "baby-pink",
+  "colors": [
+   {
+    "id": "baby-pink",
+    "name": "Baby Pink",
+    "swatch": "#e7b9c4",
+    "filter": "none",
+    "sideFilter": "sepia(0.36) hue-rotate(-42deg) saturate(1.65) brightness(1.05)"
+   }
+  ],
+  "subtitle": "Baby Pink \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "3b461876-9406-4711-acff-8b458589663f": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.838,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "grey-melange",
+  "colors": [
+   {
+    "id": "grey-melange",
+    "name": "Grey Melange",
+    "swatch": "#a8aaad",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "ab0649c4-71dc-43cb-8245-ccb2d3fa6e02": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "sepia(0.45) hue-rotate(188deg) saturate(2.0) brightness(0.78)",
+  "flipSide": true,
+  "frontAspect": 0.733,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "navy-blue",
+  "colors": [
+   {
+    "id": "navy-blue",
+    "name": "Navy Blue",
+    "swatch": "#1e2e4a",
+    "filter": "none",
+    "sideFilter": "sepia(0.45) hue-rotate(188deg) saturate(2.0) brightness(0.78)"
+   }
+  ],
+  "subtitle": "Navy Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "6aaf91ef-eddd-494a-baf3-e68f5ee519b3": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.82) hue-rotate(6deg) saturate(2.3) brightness(0.94)",
+  "flipSide": true,
+  "frontAspect": 0.877,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "mustard-yellow",
+  "colors": [
+   {
+    "id": "mustard-yellow",
+    "name": "Mustard Yellow",
+    "swatch": "#c79a2b",
+    "filter": "none",
+    "sideFilter": "sepia(0.82) hue-rotate(6deg) saturate(2.3) brightness(0.94)"
+   }
+  ],
+  "subtitle": "Mustard Yellow \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "bb437e38-b881-47b5-b34f-9bdc5ea126df": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)",
+  "flipSide": false,
+  "frontAspect": 0.873,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "olive-green",
+  "colors": [
+   {
+    "id": "olive-green",
+    "name": "Olive Green",
+    "swatch": "#55603e",
+    "filter": "none",
+    "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)"
+   }
+  ],
+  "subtitle": "Olive Green \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "e6545dd5-6b6a-4181-aef7-984783f8e751": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.42) hue-rotate(168deg) saturate(1.65) brightness(1.02)",
+  "flipSide": false,
+  "frontAspect": 0.952,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "sky-blue",
+  "colors": [
+   {
+    "id": "sky-blue",
+    "name": "Sky Blue",
+    "swatch": "#89b2d3",
+    "filter": "none",
+    "sideFilter": "sepia(0.42) hue-rotate(168deg) saturate(1.65) brightness(1.02)"
+   }
+  ],
+  "subtitle": "Sky Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "01b7ce0b-862e-4d59-b76a-3b815afb4c41": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.42) hue-rotate(232deg) saturate(1.4) brightness(0.96)",
+  "flipSide": true,
+  "frontAspect": 0.788,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "lavender",
+  "colors": [
+   {
+    "id": "lavender",
+    "name": "Lavender",
+    "swatch": "#b7a6cf",
+    "filter": "none",
+    "sideFilter": "sepia(0.42) hue-rotate(232deg) saturate(1.4) brightness(0.96)"
+   }
+  ],
+  "subtitle": "Lavender \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "da8f6271-fbfa-4d74-84de-7771bbc665b5": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.878,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "navy-blue",
+  "colors": [
+   {
+    "id": "navy-blue",
+    "name": "Navy Blue",
+    "swatch": "#1e2e4a",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Navy Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "99f1f790-b5c7-45af-8ca8-4b1ca4da23c2": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "sepia(0.82) hue-rotate(-36deg) saturate(2.4) brightness(0.74)",
+  "flipSide": false,
+  "frontAspect": 0.776,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "maroon",
+  "colors": [
+   {
+    "id": "maroon",
+    "name": "Maroon",
+    "swatch": "#5a1e28",
+    "filter": "none",
+    "sideFilter": "sepia(0.82) hue-rotate(-36deg) saturate(2.4) brightness(0.74)"
+   }
+  ],
+  "subtitle": "Maroon \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "a2c73d7a-34b2-4393-9785-4d0ab5643686": {
+  "sideImage": "/cutouts/side/side_lower_sand.png",
+  "sideFilter": "sepia(0.24) saturate(1.05) brightness(1.22) contrast(0.94)",
+  "flipSide": true,
+  "frontAspect": 0.444,
+  "sideAspect": 0.276,
+  "category": "Lowers",
+  "defaultColorId": "off-white",
+  "colors": [
+   {
+    "id": "off-white",
+    "name": "Off White",
+    "swatch": "#ebe6da",
+    "filter": "none",
+    "sideFilter": "sepia(0.24) saturate(1.05) brightness(1.22) contrast(0.94)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "d55d2143-0288-46b6-bad4-0b4430b96af7": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.36) hue-rotate(-42deg) saturate(1.65) brightness(1.05)",
+  "flipSide": false,
+  "frontAspect": 0.869,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "baby-pink",
+  "colors": [
+   {
+    "id": "baby-pink",
+    "name": "Baby Pink",
+    "swatch": "#e7b9c4",
+    "filter": "none",
+    "sideFilter": "sepia(0.36) hue-rotate(-42deg) saturate(1.65) brightness(1.05)"
+   }
+  ],
+  "subtitle": "Baby Pink \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "d145446f-d42a-476a-973b-c1070c1350f4": {
+  "sideImage": "/cutouts/side/side_hoodie_forest.png",
+  "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)",
+  "flipSide": false,
+  "frontAspect": 0.823,
+  "sideAspect": 0.259,
+  "category": "Hoodies",
+  "defaultColorId": "olive-green",
+  "colors": [
+   {
+    "id": "olive-green",
+    "name": "Olive Green",
+    "swatch": "#55603e",
+    "filter": "none",
+    "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)"
+   }
+  ],
+  "subtitle": "Olive Green \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "b5fa5a73-ee9b-4169-bfd1-35cecaa17d45": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "sepia(0.72) hue-rotate(185deg) saturate(3.2) brightness(1.05)",
+  "flipSide": true,
+  "frontAspect": 0.903,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "royal-blue",
+  "colors": [
+   {
+    "id": "royal-blue",
+    "name": "Royal Blue",
+    "swatch": "#1e4fa3",
+    "filter": "none",
+    "sideFilter": "sepia(0.72) hue-rotate(185deg) saturate(3.2) brightness(1.05)"
+   }
+  ],
+  "subtitle": "Navy Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "8a6261d8-e46c-4041-80e3-c79d26b32b59": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.35) hue-rotate(102deg) saturate(1.25) brightness(1.02)",
+  "flipSide": false,
+  "frontAspect": 0.774,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "mint",
+  "colors": [
+   {
+    "id": "mint",
+    "name": "Mint",
+    "swatch": "#a6c9bc",
+    "filter": "none",
+    "sideFilter": "sepia(0.35) hue-rotate(102deg) saturate(1.25) brightness(1.02)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "f45db424-6b0a-4596-8fc2-424980098814": {
+  "sideImage": "/cutouts/side/side_lower_charcoal.png",
+  "sideFilter": "brightness(0.84) contrast(1.14)",
+  "flipSide": false,
+  "frontAspect": 0.581,
+  "sideAspect": 0.281,
+  "category": "Lowers",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.84) contrast(1.14)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "24b81111-30b5-4573-ac0b-1a176d990f56": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)",
+  "flipSide": true,
+  "frontAspect": 0.917,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "dd707ca0-e95e-4ecd-abd9-24ebf2ce5018": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.95) hue-rotate(-46deg) saturate(4.2) brightness(0.76)",
+  "flipSide": false,
+  "frontAspect": 0.879,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "red",
+  "colors": [
+   {
+    "id": "red",
+    "name": "Red",
+    "swatch": "#a61c24",
+    "filter": "none",
+    "sideFilter": "sepia(0.95) hue-rotate(-46deg) saturate(4.2) brightness(0.76)"
+   }
+  ],
+  "subtitle": "Red \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "cc10a6f6-92e7-47f2-8e80-859368ac4a9b": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.42) hue-rotate(232deg) saturate(1.4) brightness(0.96)",
+  "flipSide": false,
+  "frontAspect": 0.74,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "lavender",
+  "colors": [
+   {
+    "id": "lavender",
+    "name": "Lavender",
+    "swatch": "#b7a6cf",
+    "filter": "none",
+    "sideFilter": "sepia(0.42) hue-rotate(232deg) saturate(1.4) brightness(0.96)"
+   }
+  ],
+  "subtitle": "Lavender \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "023fcc9e-2984-48c4-bda0-6b7ead5d2758": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "brightness(1.16) saturate(0.25)",
+  "flipSide": true,
+  "frontAspect": 0.765,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "white",
+  "colors": [
+   {
+    "id": "white",
+    "name": "White",
+    "swatch": "#f4f4f1",
+    "filter": "none",
+    "sideFilter": "brightness(1.16) saturate(0.25)"
+   }
+  ],
+  "subtitle": "White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "c01577b4-ee5f-4e10-b380-57cc4814deb4": {
+  "sideImage": "/cutouts/side/side_lower_charcoal.png",
+  "sideFilter": "sepia(0.38) hue-rotate(185deg) saturate(1.9) brightness(0.95)",
+  "flipSide": false,
+  "frontAspect": 0.459,
+  "sideAspect": 0.281,
+  "category": "Lowers",
+  "defaultColorId": "navy-blue",
+  "colors": [
+   {
+    "id": "navy-blue",
+    "name": "Navy Blue",
+    "swatch": "#1e2e4a",
+    "filter": "none",
+    "sideFilter": "sepia(0.38) hue-rotate(185deg) saturate(1.9) brightness(0.95)"
+   }
+  ],
+  "subtitle": "Navy Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "9a9c5f52-5f8a-4d00-8d81-3a6e89ef1dec": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.78) hue-rotate(6deg) saturate(2.2) brightness(0.96)",
+  "flipSide": false,
+  "frontAspect": 0.873,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "mustard-yellow",
+  "colors": [
+   {
+    "id": "mustard-yellow",
+    "name": "Mustard Yellow",
+    "swatch": "#c79a2b",
+    "filter": "none",
+    "sideFilter": "sepia(0.78) hue-rotate(6deg) saturate(2.2) brightness(0.96)"
+   }
+  ],
+  "subtitle": "Mustard Yellow \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "fc617ca1-3028-427e-ae53-1ae496a36e2d": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "sepia(0.85) hue-rotate(-38deg) saturate(2.6) brightness(1.08)",
+  "flipSide": true,
+  "frontAspect": 0.945,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "maroon",
+  "colors": [
+   {
+    "id": "maroon",
+    "name": "Maroon",
+    "swatch": "#5a1e28",
+    "filter": "none",
+    "sideFilter": "sepia(0.85) hue-rotate(-38deg) saturate(2.6) brightness(1.08)"
+   }
+  ],
+  "subtitle": "Maroon \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "ff790b02-e3d1-4ef7-b7c4-6764d20789fc": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.55) hue-rotate(174deg) saturate(2.0) brightness(0.94)",
+  "flipSide": false,
+  "frontAspect": 0.857,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "sky-blue",
+  "colors": [
+   {
+    "id": "sky-blue",
+    "name": "Sky Blue",
+    "swatch": "#89b2d3",
+    "filter": "none",
+    "sideFilter": "sepia(0.55) hue-rotate(174deg) saturate(2.0) brightness(0.94)"
+   }
+  ],
+  "subtitle": "Sky Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "5c7bb860-8390-493b-b989-c6952471b8bb": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "grayscale(1) brightness(0.96) contrast(0.98)",
+  "flipSide": false,
+  "frontAspect": 0.993,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "grey-melange",
+  "colors": [
+   {
+    "id": "grey-melange",
+    "name": "Grey Melange",
+    "swatch": "#8e8f92",
+    "filter": "none",
+    "sideFilter": "grayscale(1) brightness(0.96) contrast(0.98)"
+   }
+  ],
+  "subtitle": "Grey Melange \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "ff7b591c-dbaa-4ede-ab83-f5a2c6c0224e": {
+  "sideImage": "/cutouts/side/side_lower_sand.png",
+  "sideFilter": "sepia(0.24) saturate(1.05) brightness(1.22) contrast(0.94)",
+  "flipSide": true,
+  "frontAspect": 0.495,
+  "sideAspect": 0.276,
+  "category": "Lowers",
+  "defaultColorId": "off-white",
+  "colors": [
+   {
+    "id": "off-white",
+    "name": "Off White",
+    "swatch": "#ebe6da",
+    "filter": "none",
+    "sideFilter": "sepia(0.24) saturate(1.05) brightness(1.22) contrast(0.94)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "7669e2a3-6cb3-4cc0-b7d0-2cb009c6e211": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)",
+  "flipSide": false,
+  "frontAspect": 0.985,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "olive-green",
+  "colors": [
+   {
+    "id": "olive-green",
+    "name": "Olive Green",
+    "swatch": "#55603e",
+    "filter": "none",
+    "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)"
+   }
+  ],
+  "subtitle": "Olive Green \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "e614abf6-2bb5-45b7-bb38-9546c3d70277": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.38) hue-rotate(102deg) saturate(1.35) brightness(0.96)",
+  "flipSide": false,
+  "frontAspect": 0.824,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "mint",
+  "colors": [
+   {
+    "id": "mint",
+    "name": "Mint",
+    "swatch": "#a6c9bc",
+    "filter": "none",
+    "sideFilter": "sepia(0.38) hue-rotate(102deg) saturate(1.35) brightness(0.96)"
+   }
+  ],
+  "subtitle": "Mint \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "959d6da4-da60-45ed-86d6-a35d38b51d84": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.52) hue-rotate(-28deg) saturate(2.15) brightness(0.94)",
+  "flipSide": true,
+  "frontAspect": 0.811,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "coral",
+  "colors": [
+   {
+    "id": "coral",
+    "name": "Coral",
+    "swatch": "#d97b6c",
+    "filter": "none",
+    "sideFilter": "sepia(0.52) hue-rotate(-28deg) saturate(2.15) brightness(0.94)"
+   }
+  ],
+  "subtitle": "Coral \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "081fb5f2-39d6-47f6-96a6-f6ed9cfceae0": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.951,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "navy-blue",
+  "colors": [
+   {
+    "id": "navy-blue",
+    "name": "Navy Blue",
+    "swatch": "#1e2e4a",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Navy Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "13157120-9d8e-4a18-9a65-311715e7778a": {
+  "sideImage": "/cutouts/side/side_lower_charcoal.png",
+  "sideFilter": "sepia(0.5) hue-rotate(78deg) saturate(1.7) brightness(0.95)",
+  "flipSide": false,
+  "frontAspect": 0.607,
+  "sideAspect": 0.281,
+  "category": "Lowers",
+  "defaultColorId": "bottle-green",
+  "colors": [
+   {
+    "id": "bottle-green",
+    "name": "Bottle Green",
+    "swatch": "#173d2c",
+    "filter": "none",
+    "sideFilter": "sepia(0.5) hue-rotate(78deg) saturate(1.7) brightness(0.95)"
+   }
+  ],
+  "subtitle": "Bottle Green \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "5d57212e-7a62-4d7d-a897-073799c004e8": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.22) saturate(1.05) brightness(0.98)",
+  "flipSide": true,
+  "frontAspect": 0.769,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "off-white",
+  "colors": [
+   {
+    "id": "off-white",
+    "name": "Off White",
+    "swatch": "#ebe6da",
+    "filter": "none",
+    "sideFilter": "sepia(0.22) saturate(1.05) brightness(0.98)"
+   }
+  ],
+  "subtitle": "Black \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "9a4f192f-5293-4e5f-a0e5-923b06a7fdf5": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "sepia(0.82) hue-rotate(-36deg) saturate(2.4) brightness(0.74)",
+  "flipSide": false,
+  "frontAspect": 0.697,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "maroon",
+  "colors": [
+   {
+    "id": "maroon",
+    "name": "Maroon",
+    "swatch": "#5a1e28",
+    "filter": "none",
+    "sideFilter": "sepia(0.82) hue-rotate(-36deg) saturate(2.4) brightness(0.74)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "4db4a1a7-5472-4d57-b956-a160fb73b976": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.873,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "navy-blue",
+  "colors": [
+   {
+    "id": "navy-blue",
+    "name": "Navy Blue",
+    "swatch": "#1e2e4a",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Black \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "463815b8-e4df-4f62-8d0a-7c16ab882037": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "brightness(0.55) contrast(1.22)",
+  "flipSide": true,
+  "frontAspect": 0.758,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.55) contrast(1.22)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "36e82f4f-ed47-41bf-8adc-689512a1b873": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "sepia(0.35) hue-rotate(174deg) saturate(1.25) brightness(1.32)",
+  "flipSide": false,
+  "frontAspect": 0.801,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "slate-blue",
+  "colors": [
+   {
+    "id": "slate-blue",
+    "name": "Slate Blue",
+    "swatch": "#4b6274",
+    "filter": "none",
+    "sideFilter": "sepia(0.35) hue-rotate(174deg) saturate(1.25) brightness(1.32)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "0c2f80a9-db7b-4b32-aa3a-63481f03f73d": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "sepia(0.75) hue-rotate(-24deg) saturate(2.2) brightness(1.42)",
+  "flipSide": false,
+  "frontAspect": 0.833,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "terracotta",
+  "colors": [
+   {
+    "id": "terracotta",
+    "name": "Terracotta",
+    "swatch": "#a65e4d",
+    "filter": "none",
+    "sideFilter": "sepia(0.75) hue-rotate(-24deg) saturate(2.2) brightness(1.42)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "4ca773b4-748c-4c5a-ab77-300194237928": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "sepia(0.85) hue-rotate(-38deg) saturate(2.6) brightness(1.08)",
+  "flipSide": true,
+  "frontAspect": 0.843,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "maroon",
+  "colors": [
+   {
+    "id": "maroon",
+    "name": "Maroon",
+    "swatch": "#5a1e28",
+    "filter": "none",
+    "sideFilter": "sepia(0.85) hue-rotate(-38deg) saturate(2.6) brightness(1.08)"
+   }
+  ],
+  "subtitle": "Mustard Yellow \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "43eb34f1-f610-4d25-98e9-1112c8a656ea": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.749,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "name": "Charcoal",
+    "swatch": "#4a4b4d",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "1a8496d5-0866-4609-a881-2e8fac83e26e": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "sepia(0.85) hue-rotate(-14deg) saturate(1.5) brightness(0.76)",
+  "flipSide": false,
+  "frontAspect": 0.702,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "brown",
+  "colors": [
+   {
+    "id": "brown",
+    "name": "Brown",
+    "swatch": "#3a2920",
+    "filter": "none",
+    "sideFilter": "sepia(0.85) hue-rotate(-14deg) saturate(1.5) brightness(0.76)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "7f24e9d2-2c27-4e38-995c-6078becd6a30": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.18) brightness(1.06) saturate(0.7)",
+  "flipSide": true,
+  "frontAspect": 0.74,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "off-white",
+  "colors": [
+   {
+    "id": "off-white",
+    "name": "Off White",
+    "swatch": "#ebe6da",
+    "filter": "none",
+    "sideFilter": "sepia(0.18) brightness(1.06) saturate(0.7)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "187bac55-5964-4e67-83a2-36fee98d7f4b": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.787,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "grey-melange",
+  "colors": [
+   {
+    "id": "grey-melange",
+    "name": "Grey Melange",
+    "swatch": "#a8aaad",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "0c896b80-9320-4ebe-9c6c-9d6b8823fab7": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "brightness(0.55) contrast(1.22)",
+  "flipSide": false,
+  "frontAspect": 0.751,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.55) contrast(1.22)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "69c77b56-1493-4a2b-bf5a-0c5f318d4f91": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)",
+  "flipSide": true,
+  "frontAspect": 0.872,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "e9b0d5a5-c93d-4c6f-84b8-0032feef7121": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "sepia(0.35) hue-rotate(174deg) saturate(1.2) brightness(0.92)",
+  "flipSide": false,
+  "frontAspect": 0.706,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "slate-blue",
+  "colors": [
+   {
+    "id": "slate-blue",
+    "name": "Slate Blue",
+    "swatch": "#4b6274",
+    "filter": "none",
+    "sideFilter": "sepia(0.35) hue-rotate(174deg) saturate(1.2) brightness(0.92)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "1487a700-0293-49d5-9b43-036613703b44": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "brightness(1.16) saturate(0.25)",
+  "flipSide": false,
+  "frontAspect": 0.74,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "white",
+  "colors": [
+   {
+    "id": "white",
+    "name": "White",
+    "swatch": "#f4f4f1",
+    "filter": "none",
+    "sideFilter": "brightness(1.16) saturate(0.25)"
+   }
+  ],
+  "subtitle": "White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "1e8d4a6f-a67f-43c2-bb57-2e4ad2d82551": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.35) hue-rotate(102deg) saturate(1.25) brightness(1.02)",
+  "flipSide": true,
+  "frontAspect": 0.868,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "mint",
+  "colors": [
+   {
+    "id": "mint",
+    "name": "Mint",
+    "swatch": "#a6c9bc",
+    "filter": "none",
+    "sideFilter": "sepia(0.35) hue-rotate(102deg) saturate(1.25) brightness(1.02)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "a81ffc74-e92c-4ede-a5dd-42cdd92fb603": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)",
+  "flipSide": false,
+  "frontAspect": 0.73,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "196a1d3f-eb8a-4d23-b729-68ecd869540f": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "sepia(0.72) hue-rotate(185deg) saturate(3.2) brightness(1.05)",
+  "flipSide": false,
+  "frontAspect": 0.804,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "royal-blue",
+  "colors": [
+   {
+    "id": "royal-blue",
+    "name": "Royal Blue",
+    "swatch": "#1e4fa3",
+    "filter": "none",
+    "sideFilter": "sepia(0.72) hue-rotate(185deg) saturate(3.2) brightness(1.05)"
+   }
+  ],
+  "subtitle": "Navy Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "97f7392e-3264-459e-a998-79805c874313": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)",
+  "flipSide": true,
+  "frontAspect": 0.731,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "f3e2cfd3-47b3-435a-a92c-1d51d2f18d2d": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.38) hue-rotate(228deg) saturate(1.35) brightness(0.98)",
+  "flipSide": false,
+  "frontAspect": 0.862,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "lavender",
+  "colors": [
+   {
+    "id": "lavender",
+    "name": "Lavender",
+    "swatch": "#b7a6cf",
+    "filter": "none",
+    "sideFilter": "sepia(0.38) hue-rotate(228deg) saturate(1.35) brightness(0.98)"
+   }
+  ],
+  "subtitle": "Sky Blue \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "039e91e6-fbcc-4fb3-a889-7a2dc671b2bd": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "grayscale(1) brightness(0.96) contrast(0.98)",
+  "flipSide": false,
+  "frontAspect": 0.741,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "grey-melange",
+  "colors": [
+   {
+    "id": "grey-melange",
+    "name": "Grey Melange",
+    "swatch": "#a8aaad",
+    "filter": "none",
+    "sideFilter": "grayscale(1) brightness(0.96) contrast(0.98)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "002a9208-6496-41dd-9f54-a93708c5ddd1": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.95) hue-rotate(-46deg) saturate(4.2) brightness(0.76)",
+  "flipSide": true,
+  "frontAspect": 0.717,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "red",
+  "colors": [
+   {
+    "id": "red",
+    "name": "Red",
+    "swatch": "#a61c24",
+    "filter": "none",
+    "sideFilter": "sepia(0.95) hue-rotate(-46deg) saturate(4.2) brightness(0.76)"
+   }
+  ],
+  "subtitle": "Maroon \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "27eaafd8-a52d-4586-881e-ca281bd4bee1": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "brightness(0.55) contrast(1.22)",
+  "flipSide": false,
+  "frontAspect": 0.78,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.55) contrast(1.22)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "1fd76c19-9db3-4b26-b015-3b44be11b2cc": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.78) hue-rotate(6deg) saturate(2.2) brightness(0.96)",
+  "flipSide": false,
+  "frontAspect": 0.701,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "mustard-yellow",
+  "colors": [
+   {
+    "id": "mustard-yellow",
+    "name": "Mustard Yellow",
+    "swatch": "#c79a2b",
+    "filter": "none",
+    "sideFilter": "sepia(0.78) hue-rotate(6deg) saturate(2.2) brightness(0.96)"
+   }
+  ],
+  "subtitle": "Mustard Yellow \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "29737978-adda-4bcc-aceb-4c2acefa6958": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)",
+  "flipSide": true,
+  "frontAspect": 0.705,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "1d32cd9d-8bf7-4c25-bf4f-865041b34a31": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)",
+  "flipSide": false,
+  "frontAspect": 0.779,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "grayscale(1) brightness(0.76) contrast(1.18)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "b4fdfb3c-d74d-4807-96f0-65afba1f1181": {
+  "sideImage": "/cutouts/side/side_hoodie_forest.png",
+  "sideFilter": "none",
+  "flipSide": false,
+  "frontAspect": 0.807,
+  "sideAspect": 0.259,
+  "category": "Hoodies",
+  "defaultColorId": "bottle-green",
+  "colors": [
+   {
+    "id": "bottle-green",
+    "name": "Bottle Green",
+    "swatch": "#173d2c",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "e0e4b488-ec6b-482f-b5c2-863329b5ecc1": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "brightness(1.16) saturate(0.25)",
+  "flipSide": true,
+  "frontAspect": 0.707,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "white",
+  "colors": [
+   {
+    "id": "white",
+    "name": "White",
+    "swatch": "#f4f4f2",
+    "filter": "none",
+    "sideFilter": "brightness(1.16) saturate(0.25)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "d107894e-50ec-4701-8ae3-38e742886193": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.18) brightness(1.06) saturate(0.7)",
+  "flipSide": false,
+  "frontAspect": 0.724,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "off-white",
+  "colors": [
+   {
+    "id": "off-white",
+    "name": "Off White",
+    "swatch": "#ebe6da",
+    "filter": "none",
+    "sideFilter": "sepia(0.18) brightness(1.06) saturate(0.7)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "d2581dcb-a33c-47eb-a7fe-c390bd08a54e": {
+  "sideImage": "/cutouts/side/side_crewneck_sand.png",
+  "sideFilter": "sepia(0.42) hue-rotate(168deg) saturate(1.65) brightness(1.02)",
+  "flipSide": false,
+  "frontAspect": 0.712,
+  "sideAspect": 0.136,
+  "category": "Sweatshirts",
+  "defaultColorId": "sky-blue",
+  "colors": [
+   {
+    "id": "sky-blue",
+    "name": "Sky Blue",
+    "swatch": "#89b2d3",
+    "filter": "none",
+    "sideFilter": "sepia(0.42) hue-rotate(168deg) saturate(1.65) brightness(1.02)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "31cca1cb-82df-4a77-b222-6c34adf9c665": {
+  "sideImage": "/cutouts/side/side_crewneck_dark.png",
+  "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)",
+  "flipSide": true,
+  "frontAspect": 0.719,
+  "sideAspect": 0.211,
+  "category": "Sweatshirts",
+  "defaultColorId": "olive-green",
+  "colors": [
+   {
+    "id": "olive-green",
+    "name": "Olive Green",
+    "swatch": "#55603e",
+    "filter": "none",
+    "sideFilter": "sepia(0.65) hue-rotate(65deg) saturate(1.6) brightness(1.08)"
+   }
+  ],
+  "subtitle": "Olive Green \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "e6637725-fa60-424d-ad27-aaf0e724cc76": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "brightness(0.55) contrast(1.22)",
+  "flipSide": false,
+  "frontAspect": 0.75,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.55) contrast(1.22)"
+   },
+   {
+    "id": "bottle-green",
+    "name": "Bottle Green",
+    "swatch": "#173d2c",
+    "filter": "none",
+    "sideFilter": "none"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "11e7f921-e86e-40df-bae9-3c08fbba6084": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "brightness(0.55) contrast(1.22)",
+  "flipSide": false,
+  "frontAspect": 0.712,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.55) contrast(1.22)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "a28b7eca-29ab-4da8-ad89-ff5a2acbf56f": {
+  "sideImage": "/cutouts/side/side_hoodie_charcoal.png",
+  "sideFilter": "brightness(0.55) contrast(1.22)",
+  "flipSide": true,
+  "frontAspect": 0.751,
+  "sideAspect": 0.266,
+  "category": "Hoodies",
+  "defaultColorId": "black",
+  "colors": [
+   {
+    "id": "black",
+    "name": "Black",
+    "swatch": "#1b1b1b",
+    "filter": "none",
+    "sideFilter": "brightness(0.55) contrast(1.22)"
+   },
+   {
+    "id": "maroon",
+    "name": "Maroon",
+    "swatch": "#5a1e28",
+    "filter": "sepia(0.8) hue-rotate(-36deg) saturate(2.1) brightness(0.66)",
+    "sideFilter": "sepia(0.82) hue-rotate(-36deg) saturate(2.4) brightness(0.74)"
+   }
+  ],
+  "subtitle": "Black \u00b7 Dark Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ },
+ "5c5f1a2e-2853-4042-80c6-e809b2c345bb": {
+  "sideImage": "/cutouts/side/side_hoodie_ash.png",
+  "sideFilter": "sepia(0.42) hue-rotate(232deg) saturate(1.4) brightness(0.96)",
+  "flipSide": false,
+  "frontAspect": 0.7,
+  "sideAspect": 0.257,
+  "category": "Hoodies",
+  "defaultColorId": "lavender",
+  "colors": [
+   {
+    "id": "lavender",
+    "name": "Lavender",
+    "swatch": "#b7a6cf",
+    "filter": "none",
+    "sideFilter": "sepia(0.42) hue-rotate(232deg) saturate(1.4) brightness(0.96)"
+   }
+  ],
+  "subtitle": "Off White \u00b7 New Catalogue",
+  "fabricWeight": "220 GSM Cotton"
+ }
+}

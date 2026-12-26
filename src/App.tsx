@@ -4,6 +4,8 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { ProductGrid } from '@/components/ProductGrid';
+import { BestSellers } from '@/components/hanging/BestSellers';
+import { HangingRail } from '@/components/hanging/HangingRail';
 import { BrandStoryAccordion } from '@/components/Sections';
 import { Footer } from '@/components/Footer';
 import { CartDrawer, type CartItem } from '@/components/CartDrawer';
@@ -173,6 +175,8 @@ function AppContent() {
             element={
               <div className="bg-[#0F0F11] text-[#F5F5F5]">
                 <Hero />
+                <BestSellers />
+                <HangingRail />
                 <div className="border-t border-[#222227]">
                   <ProductGrid onAddToBag={handleQuickAdd} />
                 </div>
