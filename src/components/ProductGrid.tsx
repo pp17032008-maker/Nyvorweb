@@ -23,6 +23,7 @@ interface Product {
   image_url?: string;
   image?: string;
   display_order?: number;
+  is_dark_catalogue?: boolean;
   product_variants?: Variant[];
 }
 
@@ -60,7 +61,9 @@ export function ProductGrid({ onAddToBag }: Props) {
     }
 
     fetchProducts();
+    applyCategoryFromUrl();
   }, []);
+
   useEffect(() => {
     const handler = (e: Event) => {
       const detail = (e as CustomEvent<string>).detail;
@@ -72,8 +75,7 @@ export function ProductGrid({ onAddToBag }: Props) {
     return () => window.removeEventListener("nyvor:select-catalogue", handler);
   }, []);
 
-  
-  const COMING_SOON_CATS = ["t-shirts", "shirts", "jackets", "denim"];
+  const COMING_SOON_CATS = ["shirts", "jackets", "denim"];
   const normalizeCatLabel = (raw: string | null) => {
     if (!raw) return null;
     const cleaned = decodeURIComponent(raw).toLowerCase().trim();
@@ -82,12 +84,13 @@ export function ProductGrid({ onAddToBag }: Props) {
     if (cleaned === "sweatshirts") return "Sweatshirts";
     if (cleaned === "lowers") return "Lowers";
     if (cleaned === "dark catalogue" || cleaned === "dark") return "Dark Catalogue";
-    if (cleaned === "t-shirts" || cleaned === "tshirts" || cleaned === "t-shirt") return "T-Shirts";
+    if (cleaned === "t-shirts" || cleaned === "tshirts" || cleaned === "t-shirt" || cleaned === "tshirt") return "T-Shirts";
     if (cleaned === "shirts" || cleaned === "shirt") return "Shirts";
     if (cleaned === "jackets" || cleaned === "jacket") return "Jackets";
     if (cleaned === "denim") return "Denim";
     return raw;
   };
+
   const applyCategoryFromUrl = () => {
     const params = new URLSearchParams(window.location.search);
     const fromQuery = normalizeCatLabel(params.get("category"));
@@ -108,11 +111,11 @@ export function ProductGrid({ onAddToBag }: Props) {
     return false;
   };
 
-  const categories = ['All Drops', 'Hoodies', 'Sweatshirts', 'Lowers', 'Dark Catalogue'];
+  const categories = ['All Drops', 'T-Shirts', 'Hoodies', 'Sweatshirts', 'Lowers', 'Dark Catalogue'];
 
   let filtered = products.filter((p) => {
     if (activeCategory === 'All Drops') return true;
-        if (activeCategory === 'Dark Catalogue') return Boolean(p.is_dark_catalogue);
+    if (activeCategory === 'Dark Catalogue') return Boolean(p.is_dark_catalogue);
     if (!p.category) return false;
 
     const prodCat = p.category.toLowerCase().replace(/s$/, '').trim();
@@ -121,7 +124,6 @@ export function ProductGrid({ onAddToBag }: Props) {
     return prodCat.includes(targetCat) || targetCat.includes(prodCat);
   });
 
-  
   const isComingSoonCategory = COMING_SOON_CATS.includes(activeCategory.toLowerCase().trim());
   if (isComingSoonCategory) {
     return (
