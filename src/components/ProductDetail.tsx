@@ -1,11 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { ArrowLeft, Plus, Minus, Check, ChevronDown, Truck, Ruler, ShoppingBag, Zap } from 'lucide-react';
-import { createClient } from '@supabase/supabase-js';
-
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL || '';
-const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY || '';
-const supabase = createClient(supabaseUrl, supabaseAnonKey);
+import { supabase } from '../supabase';
 
 interface Variant {
   id: string;
@@ -329,7 +325,7 @@ export function ProductDetail({ onAddToBag }: Props) {
               </div>
               {sizeError && (
                 <p className="text-xs font-mono text-[#0A0A0A] bg-[#FAFAFA] border border-[#0A0A0A] px-3 py-2">
-                  * Please select a size to proceed.
+                  - Please select a size to proceed.
                 </p>
               )}
             </div>
@@ -484,13 +480,4 @@ export function ProductDetail({ onAddToBag }: Props) {
                 ))}
               </tbody>
             </table>
-            <p className="mt-5 text-xs text-[#666666] leading-relaxed border-t border-[#E5E5E5] pt-4">
-              All measurements are in inches and represent garment dimensions, not body measurements.
-              NYVOR tees are engineered with a 220 GSM heavyweight regular fit.
-            </p>
-          </div>
-        </div>
-      )}
-    </div>
-  );
-}
+            <p className="mt-5 text-xs text-[#666666] leading-relaxed border
