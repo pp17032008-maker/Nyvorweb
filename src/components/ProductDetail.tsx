@@ -325,7 +325,7 @@ export function ProductDetail({ onAddToBag }: Props) {
               </div>
               {sizeError && (
                 <p className="text-xs font-mono text-[#0A0A0A] bg-[#FAFAFA] border border-[#0A0A0A] px-3 py-2">
-                  - Please select a size to proceed.
+                  * Please select a size to proceed.
                 </p>
               )}
             </div>
@@ -480,4 +480,13 @@ export function ProductDetail({ onAddToBag }: Props) {
                 ))}
               </tbody>
             </table>
-            <p className="mt-5 text-xs text-[#666666] leading-relaxed border
+            <p className="mt-5 text-xs text-[#666666] leading-relaxed border-t border-[#E5E5E5] pt-4">
+              All measurements are in inches and represent garment dimensions, not body measurements.
+              NYVOR tees are engineered with a 220 GSM heavyweight regular fit.
+            </p>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
